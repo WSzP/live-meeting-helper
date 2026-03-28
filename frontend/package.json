@@ -18,7 +18,7 @@
     "@langchain/google-genai": "^2.1.13",
     "@tailwindcss/postcss": "^4.1.18",
     "@types/dompurify": "^3.2.0",
-    "dompurify": "^3.3.1",
+    "dompurify": "^3.3.2",
     "dotenv": "^17.2.3",
     "next": "^16.1.5",
     "next-intl": "^4.7.0",
